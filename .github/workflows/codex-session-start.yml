@@ -20,6 +20,8 @@ jobs:
         uses: icoretech/codex-action@v0
         with:
           prompt: "hi"
+          model: gpt-6-luna
+          reasoning_effort: low
           codex_config: ${{ secrets.CODEX_CONFIG_B64 }}
           sandbox: danger-full-access
           timeout: "60"
